@@ -1,4 +1,4 @@
-py lib contact and communication 
+Contact and communication 
 ===================================
 
 - **#pylib on irc.freenode.net**: you are welcome to lurk or ask questions! 

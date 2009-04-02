@@ -1,3 +1,7 @@
+=======
+py.test
+=======
+
 *py.test* is a tool for:
 
 * rapidly writing unit- and functional tests in Python
@@ -20,3 +24,19 @@ extend_: writing plugins and advanced configuration.
 .. _plugins: test-plugins.html
 .. _extend: test-ext.html
 .. _`distributed testing`: test-dist.html
+
+
+
+Contents:
+
+.. toctree::
+   :maxdepth: 2
+
+   test-quickstart
+   test-features
+   test-plugins
+   test-ext
+   test-dist
+   test-config
+   test-examples
+   impl-test

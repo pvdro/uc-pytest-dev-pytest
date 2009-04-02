@@ -1,4 +1,6 @@
-
+==========
+py.execnet
+==========
 
 ``py.execnet`` allows to:
 
@@ -7,10 +9,8 @@
 * asynchronously send and receive data between processes through channels 
 * completely avoid manual installation steps on remote places
 
-.. contents::
-
 Gateways: immediately spawn local or remote process
-----------------------------------------------------
+===================================================
 
 In order to send code to a remote place or a subprocess
 you need to instantiate a so-called Gateway object.  
@@ -34,7 +34,7 @@ There are currently three Gateway classes:
 
 
 remote_exec: execute source code remotely 
---------------------------------------------
+===================================================
 
 All gateways offer remote code execution via this high level function::
 
@@ -64,7 +64,7 @@ an example for reading the PID::
 .. _`exchange data`: 
 
 Channels: bidirectionally exchange data between hosts 
--------------------------------------------------------------
+===================================================
 
 A channel object allows to send and receive data between 
 two asynchronously running programs.  When calling
@@ -107,7 +107,7 @@ Here is the interface of channel objects::
 
 
 XSpec: string specification for gateway type and configuration
--------------------------------------------------------------------
+===============================================================
 
 ``py.execnet`` supports a simple extensible format for 
 specifying and configuring Gateways for remote execution.  
@@ -145,10 +145,10 @@ the following key/values are supported:
   
 
 Examples of py.execnet usage 
--------------------------------------
+===============================================================
 
-compare cwd() of Popen Gateways
-++++++++++++++++++++++++++++++++++++++++
+Compare cwd() of Popen Gateways
+----------------------------------------
 
 A PopenGateway has the same working directory as the instantiatior::
 
@@ -159,8 +159,8 @@ A PopenGateway has the same working directory as the instantiatior::
     >>> assert res == os.getcwd()
     >>> gw.exit()
 
-synchronously receive results from two sub processes 
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Synchronously receive results from two sub processes 
+-----------------------------------------------------
 
 Use MultiChannels for receiving multiple results from remote code::
 
@@ -173,8 +173,8 @@ Use MultiChannels for receiving multiple results from remote code::
     >>> assert 1 in l 
     >>> assert 2 in l 
    
-asynchronously receive results from two sub processes 
-+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Asynchronously receive results from two sub processes 
+-----------------------------------------------------
 
 Use ``MultiChannel.make_receive_queue()`` for asynchronously receiving 
 multiple results from remote code.  This standard Queue provides 
@@ -194,8 +194,8 @@ a result comes from::
     >>> assert chan2 in (ch1, ch2)
     >>> assert chan1 != chan2
 
-receive file contents from remote SSH account 
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Receive file contents from remote SSH account 
+-----------------------------------------------------
 
 Here is a small program that you can use to retrieve
 contents of remote files::
@@ -220,7 +220,7 @@ contents of remote files::
 
 
 Instantiate a socket server in a new subprocess 
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+-----------------------------------------------------
 
 The following example opens a PopenGateway, i.e. a python
 child process, and starts a socket server within that process 

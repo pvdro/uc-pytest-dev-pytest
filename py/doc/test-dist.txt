@@ -1,5 +1,9 @@
 .. _`distribute tests across machines`:
 
+===================
+Distributed testing
+===================
+
 ``py.test`` can ad-hoc distribute test runs to multiple CPUs or remote
 machines.  This allows to speed up development or to use special resources
 of remote machines.  Before running tests remotely, ``py.test`` efficiently 

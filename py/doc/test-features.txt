@@ -1,8 +1,5 @@
-
-.. contents:: Basic features 
-    :depth: 1
-
-py.test: cross-project general testing tool
+==================================================
+Features
 ==================================================
 
 py.test is a standalone-tool that collects and runs tests for

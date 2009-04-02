@@ -2,8 +2,6 @@
 py.xml: Lightweight and flexible xml/html generation 
 ====================================================
 
-.. contents::
-.. sectnum::
 
 Motivation
 ==========

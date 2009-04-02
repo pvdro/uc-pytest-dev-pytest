@@ -1,8 +1,9 @@
 .. _`setuptools installation`: http://pypi.python.org/pypi/setuptools
 
 
-Installing py.test
--------------------------------
+==================
+Quickstart
+==================
 
 This document assumes basic python knowledge.  If you have a
 `setuptools installation`_, install ``py.test`` by typing::
@@ -17,7 +18,7 @@ look at its documented cmdline options via this command::
     py.test -h  
 
 Writing and running a test
----------------------------
+==========================
 
 ``py.test`` is the command line tool to run tests.  
 Let's write a first test module by putting the following

@@ -2,8 +2,6 @@
 Visions and ideas for further development of the py lib
 =======================================================
 
-.. contents::
-.. sectnum::
 
 This document tries to describe directions and guiding ideas
 for the near-future development of the py lib.  *Note that all

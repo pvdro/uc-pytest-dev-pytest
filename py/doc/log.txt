@@ -1,12 +1,12 @@
-.. role:: code(strong)
+.. role:: code(literal)
 .. role:: file(literal)
 
+.. XXX figure out how the code literals should be dealt with in sphinx. There is probably something builtin.
+
 ========================================
-:code:`py.log` documentation and musings
+py.log documentation and musings
 ========================================
 
-.. contents::
-.. sectnum::
 
 Foreword
 ========
@@ -15,7 +15,7 @@ This document is an attempt to briefly state the actual specification of the
 :code:`py.log` module.  It was written by Francois Pinard and also contains
 some ideas for enhancing the py.log facilities. 
 
-NOTE that `py.log` is subject to refactorings, it may change with
+NOTE that :code:`py.log` is subject to refactorings, it may change with
 the next release. 
 
 This document is meant to trigger or facilitate discussions.  It shamelessly
@@ -64,7 +64,7 @@ sub-trees, all producers in the sub-trees share, as a common prefix, the
 keywords of the node being divided.  In other words, we go further down
 in the hierarchy of producers merely by adding keywords.
 
-Using the :code:`py.log` library
+Using the py.log library
 ================================
 
 To use the :code:`py.log` library, the user must import it into a Python
@@ -200,9 +200,9 @@ Note that the consumer is responsible for adding the newline at the end
 of the log entry.  That final newline is not part of the text for the
 log entry.
 
-Other details
--------------
-
-+ Should speak about pickle-ability of :code:`py.log`.
-
-+ What is :code:`log.get` (in :file:`logger.py`)?
+.. Other details
+.. -------------
+.. XXX: fill in details
+.. + Should speak about pickle-ability of :code:`py.log`.
+.. 
+.. + What is :code:`log.get` (in :file:`logger.py`)?

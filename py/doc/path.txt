@@ -2,8 +2,6 @@
 py.path
 =======
 
-.. contents::
-.. sectnum::
 
 The 'py' lib provides a uniform high-level api to deal with filesystems
 and filesystem-like interfaces: :api:`py.path`.  It aims to offer a central
@@ -96,7 +94,7 @@ which also presents parts of the 'common' API, and shows some non-common
 methods:
 
 Searching `.txt` files 
-+++++++++++++++++++++++++++++++++++++
+..........................
 
 Search for a particular string inside all files with a .txt extension in a
 specific directory.
@@ -118,7 +116,7 @@ specific directory.
   ['textfile1.txt', 'textfile2.txt', 'textfile2.txt']
 
 Working with Paths 
-++++++++++++++++++++
+.......................
 
 This example shows the :api:`py.path` features to deal with
 filesystem paths Note that the filesystem is never touched,
@@ -153,7 +151,7 @@ one, or a database or object tree, these functions should be available (each
 with their own notion of path seperators and dealing with conversions, etc.).
 
 Checking path types
-+++++++++++++++++++++
+.......................
 
 Now we will show a bit about the powerful 'check()' method on paths, which
 allows you to check whether a file exists, what type it is, etc.::
@@ -177,7 +175,7 @@ allows you to check whether a file exists, what type it is, etc.::
   True
 
 Setting svn-properties 
-+++++++++++++++++++++++++++++++++++++++
+.......................
 
 As an example of 'uncommon' methods, we'll show how to read and write
 properties in an :api:`py.path.svnwc` instance::
@@ -195,7 +193,7 @@ properties in an :api:`py.path.svnwc` instance::
   0
 
 SVN authentication
-++++++++++++++++++++++
+.......................
 
 Some uncommon functionality can also be provided as extensions, such as SVN
 authentication::

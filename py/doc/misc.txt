@@ -2,8 +2,6 @@
 Miscellaneous features of the py lib 
 ====================================
 
-.. contents::
-.. sectnum::
 
 Mapping the standard python library into py 
 ===========================================

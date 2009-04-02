@@ -2,9 +2,6 @@
 Why, who, what and how do you do *the py lib*? 
 ==============================================
 
-.. contents::
-.. sectnum::
-
 
 Why did we start the py lib? 
 ============================

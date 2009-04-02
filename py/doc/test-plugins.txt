@@ -1,14 +1,17 @@
+================
+Included plugins
+================
 
 Many of py.test's features are implemented as a plugin. 
 
-Default plugins
------------------------
+Included plugins
+================
 
 You can find the source code of all default plugins in 
 http://codespeak.net/svn/py/trunk/py/test/plugin/
 
 plugins that add reporting asepcts
-+++++++++++++++++++++++++++++++++++++++
+-----------------------------------
 
 pytest_terminal: default reporter for writing info to terminals 
 
@@ -17,7 +20,7 @@ pytest_resultlog: log test results in machine-readable form to a file
 pytest_eventlog: log all internal pytest events to a file 
 
 plugins for adding new test types 
-++++++++++++++++++++++++++++++++++++++++++++++
+-----------------------------------
 
 pytest_unittest: run traditional unittest TestCase instances
 
@@ -26,7 +29,7 @@ pytest_doctest: run doctests in python modules or .txt files
 pytest_restdoc: provide RestructuredText syntax and link checking
 
 plugins for python test functions
-++++++++++++++++++++++++++++++++++++++++++++++
+-----------------------------------
 
 pytest_xfail: provides "expected to fail" test marker 
 
@@ -37,7 +40,7 @@ pytest_plugintester: generic plugin apichecks, support for functional plugin tes
 pytest_apigen: tracing values of function/method calls when running tests
 
 Loading plugins and specifying dependencies 
----------------------------------------------------------
+============================================
 
 py.test loads and configures plugins at tool startup:
 
@@ -51,7 +54,7 @@ py.test loads and configures plugins at tool startup:
   variable in ``conftest.py`` files or test modules. 
 
 example: ensure a plugin is loaded 
-++++++++++++++++++++++++++++++++++++
+-----------------------------------
 
 If you create a ``conftest.py`` file with the following content:: 
 

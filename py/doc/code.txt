@@ -1,6 +1,6 @@
-==============
-:api:`py.code`
-==============
+=======
+py.code
+=======
 
 The :api:`py.code` part of the 'py lib' contains some functionality to help
 dealing with Python code objects. Even though working with Python's internal

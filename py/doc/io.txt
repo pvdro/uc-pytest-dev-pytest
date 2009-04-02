@@ -2,8 +2,6 @@
 py.io
 =======
 
-.. contents::
-.. sectnum::
 
 The 'py' lib provides helper classes for capturing IO during
 execution of a program. 

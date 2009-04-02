@@ -1,5 +1,5 @@
 py lib: Main tools and APIs
------------------------------------
+===================================
 
 `py.test`_ write and deploy unit- and functional tests to multiple machines. 
 
@@ -9,8 +9,8 @@ py lib: Main tools and APIs
 
 `py.code`_: generate python code and use advanced introspection/traceback support. 
 
-minor support functionality 
----------------------------------
+Minor support functionality 
+===================================
 
 `py lib scripts`_ to make python development easier. 
 
@@ -22,7 +22,7 @@ minor support functionality
 
 `miscellaneous features`_ describes some small but nice py lib features.
 
-  
+
 .. _`download and installation`: download.html
 .. _`py-dev at codespeak net`: http://codespeak.net/mailman/listinfo/py-dev 
 .. _`py.execnet`: execnet.html 
@@ -37,3 +37,34 @@ minor support functionality
 .. _`future`: future.html 
 .. _`miscellaneous features`: misc.html 
 .. _`0.9.2 release announcement`: release-0.9.2.html
+
+
+Full Contents
+===================================
+
+.. toctree::
+   :maxdepth: 2
+   :numbered:
+
+   test
+   execnet
+   path
+   code
+   bin
+   xml
+   io
+   log
+   misc
+   why_py
+   future
+   coding-style
+   links
+   contact
+   download
+   releases
+
+
+* :ref:`genindex`
+* :ref:`modindex`
+* :ref:`search`
+

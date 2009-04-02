@@ -2,8 +2,6 @@
 Coding Style for the Py lib and friendly applications 
 =====================================================
 
-.. contents::
-.. sectnum::
 
 Honour PEP 8: Style Guide for Python Code
 ----------------------------------------- 
